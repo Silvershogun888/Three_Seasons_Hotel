@@ -1,0 +1,4093 @@
+{
+ "name": "Three Seasons Hotel",
+ "revision": "P02",
+ "location": "Jesmondine, Lusaka",
+ "coordinates": "GLB world metres. X east, Y elevation, minus Z north. Room extents are indicative navigation areas.",
+ "floors": [
+  {
+   "id": "B1",
+   "name": "Basement",
+   "elevation": -3.06,
+   "description": "Parking and services",
+   "guidePage": 6,
+   "roomIds": [
+    "B1-Z01",
+    "B1-Z02",
+    "B1-Z03",
+    "B1-Z04",
+    "B1-Z05",
+    "B1-Z06",
+    "B1-Z07",
+    "B1-Z08",
+    "B1-Z09"
+   ],
+   "assetCount": 30
+  },
+  {
+   "id": "G",
+   "name": "Ground floor",
+   "elevation": 0,
+   "description": "Reception and dining",
+   "guidePage": 7,
+   "roomIds": [
+    "G-Z01",
+    "G-Z02",
+    "G-Z03",
+    "G-Z04",
+    "G-Z05",
+    "G-Z06",
+    "G-Z07",
+    "G-Z08",
+    "G-Z09",
+    "G-Z10",
+    "G-Z11",
+    "G-Z12",
+    "G-Z13",
+    "G-Z14",
+    "G-Z15",
+    "G-Z16",
+    "G-Z17"
+   ],
+   "assetCount": 83
+  },
+  {
+   "id": "L1",
+   "name": "First floor",
+   "elevation": 4.25,
+   "description": "Guest accommodation",
+   "guidePage": 8,
+   "roomIds": [
+    "L1-U01",
+    "L1-U02",
+    "L1-U03",
+    "L1-U04",
+    "L1-U05",
+    "L1-U06",
+    "L1-U07",
+    "L1-U08",
+    "L1-U09",
+    "L1-U10",
+    "L1-U11",
+    "L1-U12",
+    "L1-U13",
+    "L1-U14",
+    "L1-U15",
+    "L1-U16",
+    "L1-U17",
+    "L1-U18",
+    "L1-U19",
+    "L1-U20",
+    "L1-U21",
+    "L1-U22",
+    "L1-U23",
+    "L1-U24",
+    "L1-U25",
+    "L1-U26",
+    "L1-U27",
+    "L1-U28",
+    "L1-U29",
+    "L1-U30",
+    "L1-U31",
+    "L1-Z01",
+    "L1-Z02",
+    "L1-Z03",
+    "L1-Z04",
+    "L1-Z05",
+    "L1-Z06",
+    "L1-Z07",
+    "L1-Z08",
+    "L1-Z09"
+   ],
+   "assetCount": 208
+  },
+  {
+   "id": "L2",
+   "name": "Second floor",
+   "elevation": 7.31,
+   "description": "Guest accommodation",
+   "guidePage": 9,
+   "roomIds": [
+    "L2-U01",
+    "L2-U02",
+    "L2-U03",
+    "L2-U04",
+    "L2-U05",
+    "L2-U06",
+    "L2-U07",
+    "L2-U08",
+    "L2-U09",
+    "L2-U10",
+    "L2-U11",
+    "L2-U12",
+    "L2-U13",
+    "L2-U14",
+    "L2-U15",
+    "L2-U16",
+    "L2-U17",
+    "L2-U18",
+    "L2-U19",
+    "L2-U20",
+    "L2-U21",
+    "L2-U22",
+    "L2-U23",
+    "L2-U24",
+    "L2-U25",
+    "L2-U26",
+    "L2-U27",
+    "L2-U28",
+    "L2-U29",
+    "L2-U30",
+    "L2-U31",
+    "L2-Z01",
+    "L2-Z02",
+    "L2-Z03",
+    "L2-Z04",
+    "L2-Z05",
+    "L2-Z06",
+    "L2-Z07",
+    "L2-Z08",
+    "L2-Z09"
+   ],
+   "assetCount": 208
+  },
+  {
+   "id": "L3",
+   "name": "Third floor",
+   "elevation": 10.37,
+   "description": "Events and penthouse",
+   "guidePage": 10,
+   "roomIds": [
+    "L3-Z01",
+    "L3-Z02",
+    "L3-Z03",
+    "L3-Z04",
+    "L3-Z05",
+    "L3-Z06",
+    "L3-Z07",
+    "L3-Z08",
+    "L3-Z09",
+    "L3-Z10",
+    "L3-Z11",
+    "L3-Z12",
+    "L3-Z13",
+    "L3-Z14",
+    "L3-Z15",
+    "L3-Z16",
+    "L3-Z17",
+    "L3-Z18",
+    "L3-Z19"
+   ],
+   "assetCount": 59
+  },
+  {
+   "id": "R",
+   "name": "Rooftop",
+   "elevation": 13.43,
+   "description": "Plant and roof lobby",
+   "guidePage": 11,
+   "roomIds": [
+    "R-Z01",
+    "R-Z02"
+   ],
+   "assetCount": 3
+  },
+  {
+   "id": "GT",
+   "name": "Gatehouse",
+   "elevation": 0,
+   "description": "Access and traffic",
+   "guidePage": 12,
+   "roomIds": [
+    "GT-Z01",
+    "GT-Z02",
+    "GT-Z03",
+    "GT-Z04"
+   ],
+   "assetCount": 16
+  }
+ ],
+ "rooms": [
+  {
+   "id": "B1-Z01",
+   "code": "Z01",
+   "floor": "B1",
+   "name": "West lift lobby",
+   "sourceName": "West lift lobby",
+   "position": [
+    3.75,
+    -3.06,
+    -15.5
+   ],
+   "width": 7.5,
+   "depth": 5,
+   "priority": 98,
+   "guidePage": 6,
+   "modelLabel": [
+    3.74,
+    0.185,
+    -15.23
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z01-A1",
+    "B1-Z01-C1",
+    "B1-Z01-T1"
+   ]
+  },
+  {
+   "id": "B1-Z02",
+   "code": "Z02",
+   "floor": "B1",
+   "name": "West aisle",
+   "sourceName": "West aisle",
+   "position": [
+    13,
+    -3.06,
+    -9.6
+   ],
+   "width": 14,
+   "depth": 5.6,
+   "priority": 94,
+   "guidePage": 6,
+   "modelLabel": [
+    13.26,
+    0.185,
+    -10.34
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z02-C1",
+    "B1-Z02-P1",
+    "B1-Z02-W1"
+   ]
+  },
+  {
+   "id": "B1-Z03",
+   "code": "Z03",
+   "floor": "B1",
+   "name": "Ramp approach",
+   "sourceName": "Ramp approach",
+   "position": [
+    28,
+    -3.06,
+    -7.76
+   ],
+   "width": 12,
+   "depth": 5,
+   "priority": 95,
+   "guidePage": 6,
+   "modelLabel": [
+    28.15,
+    0.185,
+    -8.75
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z03-C1",
+    "B1-Z03-C2",
+    "B1-Z03-W1"
+   ]
+  },
+  {
+   "id": "B1-Z04",
+   "code": "Z04",
+   "floor": "B1",
+   "name": "Central aisle",
+   "sourceName": "Central aisle",
+   "position": [
+    37.7,
+    -3.06,
+    -11.8
+   ],
+   "width": 10,
+   "depth": 5.4,
+   "priority": 30,
+   "guidePage": 6,
+   "modelLabel": [
+    37.0,
+    0.185,
+    -13.07
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z04-C1",
+    "B1-Z04-P1"
+   ]
+  },
+  {
+   "id": "B1-Z05",
+   "code": "Z05",
+   "floor": "B1",
+   "name": "East lift lobby",
+   "sourceName": "East lift lobby",
+   "position": [
+    48.75,
+    -3.06,
+    -14.95
+   ],
+   "width": 7.5,
+   "depth": 6.1,
+   "priority": 97,
+   "guidePage": 6,
+   "modelLabel": [
+    49.58,
+    0.185,
+    -13.68
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z05-C1",
+    "B1-Z05-T1",
+    "B1-Z05-W1"
+   ]
+  },
+  {
+   "id": "B1-Z06",
+   "code": "Z06",
+   "floor": "B1",
+   "name": "North parking",
+   "sourceName": "North parking",
+   "position": [
+    56.5,
+    -3.06,
+    -23
+   ],
+   "width": 15,
+   "depth": 9.5,
+   "priority": 96,
+   "guidePage": 6,
+   "modelLabel": [
+    56.57,
+    0.185,
+    -24.64
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z06-C1",
+    "B1-Z06-P1",
+    "B1-Z06-W1"
+   ]
+  },
+  {
+   "id": "B1-Z07",
+   "code": "Z07",
+   "floor": "B1",
+   "name": "East aisle",
+   "sourceName": "East aisle",
+   "position": [
+    59.4,
+    -3.06,
+    -11.5
+   ],
+   "width": 11.5,
+   "depth": 6.3,
+   "priority": 30,
+   "guidePage": 6,
+   "modelLabel": [
+    59.44,
+    0.185,
+    -13.55
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z07-C1"
+   ]
+  },
+  {
+   "id": "B1-Z08",
+   "code": "Z08",
+   "floor": "B1",
+   "name": "South parking",
+   "sourceName": "South parking",
+   "position": [
+    55.1,
+    -3.06,
+    -3.2
+   ],
+   "width": 13,
+   "depth": 6,
+   "priority": 93,
+   "guidePage": 6,
+   "modelLabel": [
+    55.15,
+    0.185,
+    -4.05
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-Z08-C1",
+    "B1-Z08-W1"
+   ]
+  },
+  {
+   "id": "B1-Z09",
+   "code": "Z09",
+   "floor": "B1",
+   "name": "Telecom room",
+   "sourceName": "Telecom provision",
+   "position": [
+    46.25,
+    -3.06,
+    -23
+   ],
+   "width": 2.5,
+   "depth": 10,
+   "priority": 99,
+   "guidePage": 6,
+   "modelLabel": [
+    46.24,
+    0.185,
+    -20.23
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "B1-A01",
+    "B1-ODF",
+    "B1-PDU-1",
+    "B1-PDU-2",
+    "B1-PP01",
+    "B1-PP02",
+    "B1-RACK",
+    "B1-UPS",
+    "B1-Z09-A1",
+    "B1-Z09-B1"
+   ]
+  },
+  {
+   "id": "G-Z01",
+   "code": "Z01",
+   "floor": "G",
+   "name": "Reception",
+   "sourceName": "Reception",
+   "position": [
+    55.58,
+    0,
+    -9.48
+   ],
+   "width": 5.6,
+   "depth": 3.8,
+   "priority": 99,
+   "guidePage": 7,
+   "modelLabel": [
+    55.4,
+    4.105,
+    -8.2
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z01-D1",
+    "G-Z01-D2",
+    "G-Z01-D3",
+    "G-Z01-Q1",
+    "G-Z01-S1",
+    "G-Z01-T1",
+    "G-Z01-T2"
+   ]
+  },
+  {
+   "id": "G-Z02",
+   "code": "Z02",
+   "floor": "G",
+   "name": "Office",
+   "sourceName": "Office",
+   "position": [
+    59.95,
+    0,
+    -9.9
+   ],
+   "width": 2.5,
+   "depth": 4.8,
+   "priority": 84,
+   "guidePage": 7,
+   "modelLabel": [
+    59.88,
+    4.105,
+    -8.28
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z02-D1",
+    "G-Z02-D2",
+    "G-Z02-Q1",
+    "G-Z02-T1"
+   ]
+  },
+  {
+   "id": "G-Z03",
+   "code": "Z03",
+   "floor": "G",
+   "name": "Foyer",
+   "sourceName": "Foyer",
+   "position": [
+    55.7,
+    0,
+    -13.65
+   ],
+   "width": 6.2,
+   "depth": 4.1,
+   "priority": 85,
+   "guidePage": 7,
+   "modelLabel": [
+    55.75,
+    4.105,
+    -12.83
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z03-C1",
+    "G-Z03-E1",
+    "G-Z03-P1",
+    "G-Z03-W1"
+   ]
+  },
+  {
+   "id": "G-Z04",
+   "code": "Z04",
+   "floor": "G",
+   "name": "Main entrance",
+   "sourceName": "Main entrance",
+   "position": [
+    65.1,
+    0,
+    -15.3
+   ],
+   "width": 4.7,
+   "depth": 5.2,
+   "priority": 94,
+   "guidePage": 7,
+   "modelLabel": [
+    66.58,
+    4.105,
+    -16.09
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z04-A1",
+    "G-Z04-C1",
+    "G-Z04-W1"
+   ]
+  },
+  {
+   "id": "G-Z05",
+   "code": "Z05",
+   "floor": "G",
+   "name": "Dining west",
+   "sourceName": "Dining west",
+   "position": [
+    49.46,
+    0,
+    -23
+   ],
+   "width": 8.8,
+   "depth": 9.7,
+   "priority": 98,
+   "guidePage": 7,
+   "modelLabel": [
+    49.0,
+    4.105,
+    -23.58
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z05-P1",
+    "G-Z05-S1",
+    "G-Z05-W1"
+   ]
+  },
+  {
+   "id": "G-Z06",
+   "code": "Z06",
+   "floor": "G",
+   "name": "Dining east",
+   "sourceName": "Dining east",
+   "position": [
+    58.8,
+    0,
+    -23
+   ],
+   "width": 9.2,
+   "depth": 9.7,
+   "priority": 83,
+   "guidePage": 7,
+   "modelLabel": [
+    59.7,
+    4.105,
+    -23.48
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z06-S1",
+    "G-Z06-T1",
+    "G-Z06-W1"
+   ]
+  },
+  {
+   "id": "G-Z07",
+   "code": "Z07",
+   "floor": "G",
+   "name": "Kitchen",
+   "sourceName": "Kitchen",
+   "position": [
+    65.5,
+    0,
+    -23
+   ],
+   "width": 4,
+   "depth": 9.8,
+   "priority": 91,
+   "guidePage": 7,
+   "modelLabel": [
+    65.35,
+    4.105,
+    -24.74
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z07-A1",
+    "G-Z07-B1",
+    "G-Z07-D1",
+    "G-Z07-T1"
+   ]
+  },
+  {
+   "id": "G-Z08",
+   "code": "Z08",
+   "floor": "G",
+   "name": "Outdoor dining",
+   "sourceName": "Outdoor dining",
+   "position": [
+    41,
+    0,
+    -23
+   ],
+   "width": 8,
+   "depth": 10,
+   "priority": 90,
+   "guidePage": 7,
+   "modelLabel": [
+    41.25,
+    4.105,
+    -22.56
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z08-P1",
+    "G-Z08-W1"
+   ]
+  },
+  {
+   "id": "G-Z09",
+   "code": "Z09",
+   "floor": "G",
+   "name": "Pool approach",
+   "sourceName": "Pool approach",
+   "position": [
+    27.55,
+    0,
+    -21.8
+   ],
+   "width": 11.2,
+   "depth": 5.9,
+   "priority": 95,
+   "guidePage": 7,
+   "modelLabel": [
+    33.67,
+    4.105,
+    -21.23
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z09-C1",
+    "G-Z09-W1"
+   ]
+  },
+  {
+   "id": "G-Z10",
+   "code": "Z10",
+   "floor": "G",
+   "name": "Laundry",
+   "sourceName": "Laundry",
+   "position": [
+    10,
+    0,
+    -15.5
+   ],
+   "width": 5,
+   "depth": 5,
+   "priority": 93,
+   "guidePage": 7,
+   "modelLabel": [
+    10.6,
+    4.105,
+    -16.5
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z10-D1",
+    "G-Z10-T1",
+    "G-Z10-W1"
+   ]
+  },
+  {
+   "id": "G-Z11",
+   "code": "Z11",
+   "floor": "G",
+   "name": "West lobby",
+   "sourceName": "West lobby",
+   "position": [
+    3.75,
+    0,
+    -15.5
+   ],
+   "width": 7.5,
+   "depth": 5,
+   "priority": 88,
+   "guidePage": 7,
+   "modelLabel": [
+    2.66,
+    4.105,
+    -16.19
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z11-A1",
+    "G-Z11-C1",
+    "G-Z11-T1"
+   ]
+  },
+  {
+   "id": "G-Z12",
+   "code": "Z12",
+   "floor": "G",
+   "name": "Parking",
+   "sourceName": "Parking",
+   "position": [
+    20.4,
+    0,
+    -9.45
+   ],
+   "width": 37,
+   "depth": 6.8,
+   "priority": 92,
+   "guidePage": 7,
+   "modelLabel": [
+    23.75,
+    4.105,
+    -9.71
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z12-C1",
+    "G-Z12-C2",
+    "G-Z12-W1"
+   ]
+  },
+  {
+   "id": "G-Z13",
+   "code": "Z13",
+   "floor": "G",
+   "name": "Vehicle entry",
+   "sourceName": "Vehicle entry",
+   "position": [
+    63.5,
+    0,
+    -3.49
+   ],
+   "width": 7.7,
+   "depth": 6.9,
+   "priority": 86,
+   "guidePage": 7,
+   "modelLabel": [
+    65.9,
+    4.105,
+    -4.12
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z13-C1"
+   ]
+  },
+  {
+   "id": "G-Z14",
+   "code": "Z14",
+   "floor": "G",
+   "name": "Ramp",
+   "sourceName": "Ramp",
+   "position": [
+    30,
+    0,
+    -2.5
+   ],
+   "width": 15,
+   "depth": 5,
+   "priority": 89,
+   "guidePage": 7,
+   "modelLabel": [
+    34.24,
+    4.105,
+    -4.17
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z14-C1"
+   ]
+  },
+  {
+   "id": "G-Z15",
+   "code": "Z15",
+   "floor": "G",
+   "name": "East lobby",
+   "sourceName": "East lobby",
+   "position": [
+    48.75,
+    0,
+    -14.95
+   ],
+   "width": 7.5,
+   "depth": 6.1,
+   "priority": 87,
+   "guidePage": 7,
+   "modelLabel": [
+    49.65,
+    4.105,
+    -15.47
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "G-Z15-A1",
+    "G-Z15-C1",
+    "G-Z15-W1"
+   ]
+  },
+  {
+   "id": "G-Z16",
+   "code": "Z16",
+   "floor": "G",
+   "name": "IT suite",
+   "sourceName": "IT suite proposal",
+   "position": [
+    63.05,
+    0,
+    -9.9
+   ],
+   "width": 3.7,
+   "depth": 4.8,
+   "priority": 97,
+   "guidePage": 7,
+   "modelLabel": [
+    63.04,
+    4.105,
+    -13.51
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "BACKUP-01",
+    "CORE-A",
+    "CORE-B",
+    "FW-A",
+    "FW-B",
+    "G-A01",
+    "G-A02",
+    "G-MDF-A-PDU-1",
+    "G-MDF-A-PDU-2",
+    "G-MDF-A-RACK",
+    "G-MDF-B-PDU-1",
+    "G-MDF-B-PDU-2",
+    "G-MDF-B-RACK",
+    "G-ODF",
+    "G-PDU-1",
+    "G-PDU-2",
+    "G-PP01",
+    "G-PP02",
+    "G-PP03",
+    "G-RACK",
+    "G-UPS",
+    "HOST-A",
+    "HOST-B",
+    "NVR-01",
+    "TOR-A",
+    "TOR-B",
+    "WAN-01",
+    "G-Z16-A1",
+    "G-Z16-B1",
+    "G-Z16-M1"
+   ]
+  },
+  {
+   "id": "G-Z17",
+   "code": "Z17",
+   "floor": "G",
+   "name": "CCTV room",
+   "sourceName": "Monitoring proposal",
+   "position": [
+    66.17,
+    0,
+    -9.9
+   ],
+   "width": 2.54,
+   "depth": 4.8,
+   "priority": 96,
+   "guidePage": 7,
+   "modelLabel": [
+    66.34,
+    4.105,
+    -13.52
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "DISPLAY-1",
+    "DISPLAY-2",
+    "G-Z17-A1",
+    "G-Z17-C1",
+    "G-Z17-N1",
+    "G-Z17-N2",
+    "G-Z17-T1"
+   ]
+  },
+  {
+   "id": "L1-U01",
+   "code": "U01",
+   "floor": "L1",
+   "name": "Unit 01",
+   "sourceName": "Plan unit 1",
+   "position": [
+    65.625,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 8,
+   "modelLabel": [
+    65.645,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U01-H1",
+    "L1-U01-J1",
+    "L1-U01-LK",
+    "L1-U01-T1",
+    "L1-U01-V1",
+    "L1-U01-W1"
+   ]
+  },
+  {
+   "id": "L1-U02",
+   "code": "U02",
+   "floor": "L1",
+   "name": "Unit 02",
+   "sourceName": "Plan unit 2",
+   "position": [
+    61.875,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 8,
+   "modelLabel": [
+    61.895,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U02-H1",
+    "L1-U02-J1",
+    "L1-U02-LK",
+    "L1-U02-T1",
+    "L1-U02-V1"
+   ]
+  },
+  {
+   "id": "L1-U03",
+   "code": "U03",
+   "floor": "L1",
+   "name": "Unit 03",
+   "sourceName": "Plan unit 3",
+   "position": [
+    58.125,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 8,
+   "modelLabel": [
+    58.145,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U03-H1",
+    "L1-U03-J1",
+    "L1-U03-LK",
+    "L1-U03-T1",
+    "L1-U03-V1",
+    "L1-U03-W1"
+   ]
+  },
+  {
+   "id": "L1-U04",
+   "code": "U04",
+   "floor": "L1",
+   "name": "Unit 04",
+   "sourceName": "Plan unit 4",
+   "position": [
+    54.375,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 8,
+   "modelLabel": [
+    54.395,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U04-H1",
+    "L1-U04-J1",
+    "L1-U04-LK",
+    "L1-U04-T1",
+    "L1-U04-V1"
+   ]
+  },
+  {
+   "id": "L1-U05",
+   "code": "U05",
+   "floor": "L1",
+   "name": "Unit 05",
+   "sourceName": "Plan unit 5",
+   "position": [
+    50.625,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 8,
+   "modelLabel": [
+    50.645,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U05-H1",
+    "L1-U05-J1",
+    "L1-U05-LK",
+    "L1-U05-T1",
+    "L1-U05-V1",
+    "L1-U05-W1"
+   ]
+  },
+  {
+   "id": "L1-U06",
+   "code": "U06",
+   "floor": "L1",
+   "name": "Unit 06",
+   "sourceName": "Plan unit 6",
+   "position": [
+    46.875,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 8,
+   "modelLabel": [
+    46.895,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U06-H1",
+    "L1-U06-J1",
+    "L1-U06-LK",
+    "L1-U06-T1",
+    "L1-U06-V1"
+   ]
+  },
+  {
+   "id": "L1-U07",
+   "code": "U07",
+   "floor": "L1",
+   "name": "Unit 07",
+   "sourceName": "Plan unit 7",
+   "position": [
+    43.125,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 8,
+   "modelLabel": [
+    43.145,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U07-H1",
+    "L1-U07-J1",
+    "L1-U07-LK",
+    "L1-U07-T1",
+    "L1-U07-V1",
+    "L1-U07-W1"
+   ]
+  },
+  {
+   "id": "L1-U08",
+   "code": "U08",
+   "floor": "L1",
+   "name": "Unit 08",
+   "sourceName": "Plan unit 8",
+   "position": [
+    39.375,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 8,
+   "modelLabel": [
+    39.395,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U08-H1",
+    "L1-U08-J1",
+    "L1-U08-LK",
+    "L1-U08-T1",
+    "L1-U08-V1"
+   ]
+  },
+  {
+   "id": "L1-U09",
+   "code": "U09",
+   "floor": "L1",
+   "name": "Unit 09",
+   "sourceName": "Plan unit 9",
+   "position": [
+    35.625,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 8,
+   "modelLabel": [
+    35.645,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U09-H1",
+    "L1-U09-J1",
+    "L1-U09-LK",
+    "L1-U09-T1",
+    "L1-U09-V1",
+    "L1-U09-W1"
+   ]
+  },
+  {
+   "id": "L1-U10",
+   "code": "U10",
+   "floor": "L1",
+   "name": "Unit 10",
+   "sourceName": "Plan unit 10",
+   "position": [
+    31.875,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 8,
+   "modelLabel": [
+    31.895,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U10-H1",
+    "L1-U10-J1",
+    "L1-U10-LK",
+    "L1-U10-T1",
+    "L1-U10-V1"
+   ]
+  },
+  {
+   "id": "L1-U11",
+   "code": "U11",
+   "floor": "L1",
+   "name": "Unit 11",
+   "sourceName": "Plan unit 11",
+   "position": [
+    28.125,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 8,
+   "modelLabel": [
+    28.145,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U11-H1",
+    "L1-U11-J1",
+    "L1-U11-LK",
+    "L1-U11-T1",
+    "L1-U11-V1",
+    "L1-U11-W1"
+   ]
+  },
+  {
+   "id": "L1-U12",
+   "code": "U12",
+   "floor": "L1",
+   "name": "Unit 12",
+   "sourceName": "Plan unit 12",
+   "position": [
+    24.375,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 8,
+   "modelLabel": [
+    24.395,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U12-H1",
+    "L1-U12-J1",
+    "L1-U12-LK",
+    "L1-U12-T1",
+    "L1-U12-V1"
+   ]
+  },
+  {
+   "id": "L1-U13",
+   "code": "U13",
+   "floor": "L1",
+   "name": "Unit 13",
+   "sourceName": "Plan unit 13",
+   "position": [
+    20.625,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 8,
+   "modelLabel": [
+    20.645,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U13-H1",
+    "L1-U13-J1",
+    "L1-U13-LK",
+    "L1-U13-T1",
+    "L1-U13-V1",
+    "L1-U13-W1"
+   ]
+  },
+  {
+   "id": "L1-U14",
+   "code": "U14",
+   "floor": "L1",
+   "name": "Unit 14",
+   "sourceName": "Plan unit 14",
+   "position": [
+    16.875,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 8,
+   "modelLabel": [
+    16.895,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U14-H1",
+    "L1-U14-J1",
+    "L1-U14-LK",
+    "L1-U14-T1",
+    "L1-U14-V1"
+   ]
+  },
+  {
+   "id": "L1-U15",
+   "code": "U15",
+   "floor": "L1",
+   "name": "Unit 15",
+   "sourceName": "Plan unit 15",
+   "position": [
+    13.125,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 8,
+   "modelLabel": [
+    13.145,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U15-H1",
+    "L1-U15-J1",
+    "L1-U15-LK",
+    "L1-U15-T1",
+    "L1-U15-V1",
+    "L1-U15-W1"
+   ]
+  },
+  {
+   "id": "L1-U16",
+   "code": "U16",
+   "floor": "L1",
+   "name": "Unit 16",
+   "sourceName": "Plan unit 16",
+   "position": [
+    9.375,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 8,
+   "modelLabel": [
+    9.395,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U16-H1",
+    "L1-U16-J1",
+    "L1-U16-LK",
+    "L1-U16-T1",
+    "L1-U16-V1"
+   ]
+  },
+  {
+   "id": "L1-U17",
+   "code": "U17",
+   "floor": "L1",
+   "name": "Unit 17",
+   "sourceName": "Plan unit 17",
+   "position": [
+    5.625,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 8,
+   "modelLabel": [
+    5.645,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U17-H1",
+    "L1-U17-J1",
+    "L1-U17-LK",
+    "L1-U17-T1",
+    "L1-U17-V1",
+    "L1-U17-W1"
+   ]
+  },
+  {
+   "id": "L1-U18",
+   "code": "U18",
+   "floor": "L1",
+   "name": "Unit 18",
+   "sourceName": "Plan unit 18",
+   "position": [
+    1.875,
+    4.25,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 8,
+   "modelLabel": [
+    1.895,
+    7.445,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U18-H1",
+    "L1-U18-J1",
+    "L1-U18-LK",
+    "L1-U18-T1",
+    "L1-U18-V1"
+   ]
+  },
+  {
+   "id": "L1-U19",
+   "code": "U19",
+   "floor": "L1",
+   "name": "Unit 19",
+   "sourceName": "Plan unit 19",
+   "position": [
+    9.583,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 8,
+   "modelLabel": [
+    9.60333,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U19-H1",
+    "L1-U19-J1",
+    "L1-U19-LK",
+    "L1-U19-T1",
+    "L1-U19-V1",
+    "L1-U19-W1"
+   ]
+  },
+  {
+   "id": "L1-U20",
+   "code": "U20",
+   "floor": "L1",
+   "name": "Unit 20",
+   "sourceName": "Plan unit 20",
+   "position": [
+    13.75,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 8,
+   "modelLabel": [
+    13.77,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U20-H1",
+    "L1-U20-J1",
+    "L1-U20-LK",
+    "L1-U20-T1",
+    "L1-U20-V1"
+   ]
+  },
+  {
+   "id": "L1-U21",
+   "code": "U21",
+   "floor": "L1",
+   "name": "Unit 21",
+   "sourceName": "Plan unit 21",
+   "position": [
+    17.917,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 8,
+   "modelLabel": [
+    17.93667,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U21-H1",
+    "L1-U21-J1",
+    "L1-U21-LK",
+    "L1-U21-T1",
+    "L1-U21-V1",
+    "L1-U21-W1"
+   ]
+  },
+  {
+   "id": "L1-U22",
+   "code": "U22",
+   "floor": "L1",
+   "name": "Unit 22",
+   "sourceName": "Plan unit 22",
+   "position": [
+    22.083,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 8,
+   "modelLabel": [
+    22.10333,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U22-H1",
+    "L1-U22-J1",
+    "L1-U22-LK",
+    "L1-U22-T1",
+    "L1-U22-V1"
+   ]
+  },
+  {
+   "id": "L1-U23",
+   "code": "U23",
+   "floor": "L1",
+   "name": "Unit 23",
+   "sourceName": "Plan unit 23",
+   "position": [
+    26.25,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 8,
+   "modelLabel": [
+    26.27,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U23-H1",
+    "L1-U23-J1",
+    "L1-U23-LK",
+    "L1-U23-T1",
+    "L1-U23-V1",
+    "L1-U23-W1"
+   ]
+  },
+  {
+   "id": "L1-U24",
+   "code": "U24",
+   "floor": "L1",
+   "name": "Unit 24",
+   "sourceName": "Plan unit 24",
+   "position": [
+    30.417,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 8,
+   "modelLabel": [
+    30.43667,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U24-H1",
+    "L1-U24-J1",
+    "L1-U24-LK",
+    "L1-U24-T1",
+    "L1-U24-V1"
+   ]
+  },
+  {
+   "id": "L1-U25",
+   "code": "U25",
+   "floor": "L1",
+   "name": "Unit 25",
+   "sourceName": "Plan unit 25",
+   "position": [
+    34.583,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 8,
+   "modelLabel": [
+    34.60333,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U25-H1",
+    "L1-U25-J1",
+    "L1-U25-LK",
+    "L1-U25-T1",
+    "L1-U25-V1",
+    "L1-U25-W1"
+   ]
+  },
+  {
+   "id": "L1-U26",
+   "code": "U26",
+   "floor": "L1",
+   "name": "Unit 26",
+   "sourceName": "Plan unit 26",
+   "position": [
+    38.75,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 8,
+   "modelLabel": [
+    38.77,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U26-H1",
+    "L1-U26-J1",
+    "L1-U26-LK",
+    "L1-U26-T1",
+    "L1-U26-V1"
+   ]
+  },
+  {
+   "id": "L1-U27",
+   "code": "U27",
+   "floor": "L1",
+   "name": "Unit 27",
+   "sourceName": "Plan unit 27",
+   "position": [
+    42.917,
+    4.25,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 8,
+   "modelLabel": [
+    42.93667,
+    7.445,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U27-H1",
+    "L1-U27-J1",
+    "L1-U27-LK",
+    "L1-U27-T1",
+    "L1-U27-V1",
+    "L1-U27-W1"
+   ]
+  },
+  {
+   "id": "L1-U28",
+   "code": "U28",
+   "floor": "L1",
+   "name": "Unit 28",
+   "sourceName": "Plan unit 28",
+   "position": [
+    47.8125,
+    4.25,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 58,
+   "guidePage": 8,
+   "modelLabel": [
+    47.8325,
+    7.445,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U28-H1",
+    "L1-U28-J1",
+    "L1-U28-LK",
+    "L1-U28-T1",
+    "L1-U28-V1",
+    "L1-U28-W1"
+   ]
+  },
+  {
+   "id": "L1-U29",
+   "code": "U29",
+   "floor": "L1",
+   "name": "Unit 29",
+   "sourceName": "Plan unit 29",
+   "position": [
+    53.4375,
+    4.25,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 59,
+   "guidePage": 8,
+   "modelLabel": [
+    53.4575,
+    7.445,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U29-H1",
+    "L1-U29-J1",
+    "L1-U29-LK",
+    "L1-U29-T1",
+    "L1-U29-V1",
+    "L1-U29-W1"
+   ]
+  },
+  {
+   "id": "L1-U30",
+   "code": "U30",
+   "floor": "L1",
+   "name": "Unit 30",
+   "sourceName": "Plan unit 30",
+   "position": [
+    59.0625,
+    4.25,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 55,
+   "guidePage": 8,
+   "modelLabel": [
+    59.0825,
+    7.445,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U30-H1",
+    "L1-U30-J1",
+    "L1-U30-LK",
+    "L1-U30-T1",
+    "L1-U30-V1",
+    "L1-U30-W1"
+   ]
+  },
+  {
+   "id": "L1-U31",
+   "code": "U31",
+   "floor": "L1",
+   "name": "Unit 31",
+   "sourceName": "Plan unit 31",
+   "position": [
+    64.6875,
+    4.25,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 56,
+   "guidePage": 8,
+   "modelLabel": [
+    64.7075,
+    7.445,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L1-U31-H1",
+    "L1-U31-J1",
+    "L1-U31-LK",
+    "L1-U31-T1",
+    "L1-U31-V1",
+    "L1-U31-W1"
+   ]
+  },
+  {
+   "id": "L1-Z01",
+   "code": "Z01",
+   "floor": "L1",
+   "name": "West lift lobby",
+   "sourceName": "West lift lobby",
+   "position": [
+    3.75,
+    4.25,
+    -15.55
+   ],
+   "width": 7.5,
+   "depth": 4.9,
+   "priority": 98,
+   "guidePage": 8,
+   "modelLabel": [
+    3.4,
+    7.495,
+    -16.39
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z01-C1",
+    "L1-Z01-T1",
+    "L1-Z01-W1"
+   ]
+  },
+  {
+   "id": "L1-Z02",
+   "code": "Z02",
+   "floor": "L1",
+   "name": "West store",
+   "sourceName": "West store",
+   "position": [
+    1.5,
+    4.25,
+    -11.38
+   ],
+   "width": 3,
+   "depth": 3.08,
+   "priority": 30,
+   "guidePage": 8,
+   "modelLabel": [
+    2.83,
+    7.495,
+    -10.5
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z02-A1"
+   ]
+  },
+  {
+   "id": "L1-Z03",
+   "code": "Z03",
+   "floor": "L1",
+   "name": "Passage west",
+   "sourceName": "Passage west",
+   "position": [
+    10.5,
+    4.25,
+    -9
+   ],
+   "width": 19,
+   "depth": 1.7,
+   "priority": 30,
+   "guidePage": 8,
+   "modelLabel": [
+    11.29,
+    7.495,
+    -9.79
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z03-C1",
+    "L1-Z03-P1"
+   ]
+  },
+  {
+   "id": "L1-Z04",
+   "code": "Z04",
+   "floor": "L1",
+   "name": "Passage centre",
+   "sourceName": "Passage centre",
+   "position": [
+    27.7,
+    4.25,
+    -9
+   ],
+   "width": 15.4,
+   "depth": 1.7,
+   "priority": 30,
+   "guidePage": 8,
+   "modelLabel": [
+    28.37,
+    7.495,
+    -9.79
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z04-C1",
+    "L1-Z04-P1",
+    "L1-Z04-W1"
+   ]
+  },
+  {
+   "id": "L1-Z05",
+   "code": "Z05",
+   "floor": "L1",
+   "name": "Passage east",
+   "sourceName": "Passage east",
+   "position": [
+    40,
+    4.25,
+    -9
+   ],
+   "width": 9.2,
+   "depth": 1.7,
+   "priority": 30,
+   "guidePage": 8,
+   "modelLabel": [
+    41.52,
+    7.495,
+    -9.79
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z05-C1",
+    "L1-Z05-P1"
+   ]
+  },
+  {
+   "id": "L1-Z06",
+   "code": "Z06",
+   "floor": "L1",
+   "name": "East lift lobby",
+   "sourceName": "East lift lobby",
+   "position": [
+    48.75,
+    4.25,
+    -14.95
+   ],
+   "width": 7.5,
+   "depth": 6.1,
+   "priority": 97,
+   "guidePage": 8,
+   "modelLabel": [
+    49.73,
+    7.495,
+    -14.77
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z06-C1",
+    "L1-Z06-T1"
+   ]
+  },
+  {
+   "id": "L1-Z07",
+   "code": "Z07",
+   "floor": "L1",
+   "name": "Foyer",
+   "sourceName": "Foyer",
+   "position": [
+    57.4,
+    4.25,
+    -11.03
+   ],
+   "width": 9,
+   "depth": 3.5,
+   "priority": 96,
+   "guidePage": 8,
+   "modelLabel": [
+    57.56,
+    7.495,
+    -12.94
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z07-C1",
+    "L1-Z07-P1",
+    "L1-Z07-W1"
+   ]
+  },
+  {
+   "id": "L1-Z08",
+   "code": "Z08",
+   "floor": "L1",
+   "name": "North corridor",
+   "sourceName": "North corridor",
+   "position": [
+    56.22,
+    4.25,
+    -18.95
+   ],
+   "width": 14.8,
+   "depth": 1.8,
+   "priority": 95,
+   "guidePage": 8,
+   "modelLabel": [
+    56.0,
+    7.495,
+    -19.68
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-Z08-C1"
+   ]
+  },
+  {
+   "id": "L1-Z09",
+   "code": "Z09",
+   "floor": "L1",
+   "name": "Telecom room",
+   "sourceName": "Telecom provision",
+   "position": [
+    46.34,
+    4.25,
+    -10.88
+   ],
+   "width": 2.68,
+   "depth": 2.05,
+   "priority": 99,
+   "guidePage": 8,
+   "modelLabel": [
+    46.41,
+    7.495,
+    -10.5
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L1-A01",
+    "L1-A02",
+    "L1-A03",
+    "L1-A04",
+    "L1-ODF",
+    "L1-PDU-1",
+    "L1-PDU-2",
+    "L1-PP01",
+    "L1-PP02",
+    "L1-PP03",
+    "L1-PP04",
+    "L1-PP05",
+    "L1-PP06",
+    "L1-PP07",
+    "L1-PP08",
+    "L1-RACK",
+    "L1-UPS",
+    "L1-Z09-A1"
+   ]
+  },
+  {
+   "id": "L2-U01",
+   "code": "U01",
+   "floor": "L2",
+   "name": "Unit 01",
+   "sourceName": "Plan unit 1",
+   "position": [
+    65.625,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 9,
+   "modelLabel": [
+    65.645,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U01-H1",
+    "L2-U01-J1",
+    "L2-U01-LK",
+    "L2-U01-T1",
+    "L2-U01-V1",
+    "L2-U01-W1"
+   ]
+  },
+  {
+   "id": "L2-U02",
+   "code": "U02",
+   "floor": "L2",
+   "name": "Unit 02",
+   "sourceName": "Plan unit 2",
+   "position": [
+    61.875,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 9,
+   "modelLabel": [
+    61.895,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U02-H1",
+    "L2-U02-J1",
+    "L2-U02-LK",
+    "L2-U02-T1",
+    "L2-U02-V1"
+   ]
+  },
+  {
+   "id": "L2-U03",
+   "code": "U03",
+   "floor": "L2",
+   "name": "Unit 03",
+   "sourceName": "Plan unit 3",
+   "position": [
+    58.125,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 9,
+   "modelLabel": [
+    58.145,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U03-H1",
+    "L2-U03-J1",
+    "L2-U03-LK",
+    "L2-U03-T1",
+    "L2-U03-V1",
+    "L2-U03-W1"
+   ]
+  },
+  {
+   "id": "L2-U04",
+   "code": "U04",
+   "floor": "L2",
+   "name": "Unit 04",
+   "sourceName": "Plan unit 4",
+   "position": [
+    54.375,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 9,
+   "modelLabel": [
+    54.395,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U04-H1",
+    "L2-U04-J1",
+    "L2-U04-LK",
+    "L2-U04-T1",
+    "L2-U04-V1"
+   ]
+  },
+  {
+   "id": "L2-U05",
+   "code": "U05",
+   "floor": "L2",
+   "name": "Unit 05",
+   "sourceName": "Plan unit 5",
+   "position": [
+    50.625,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 9,
+   "modelLabel": [
+    50.645,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U05-H1",
+    "L2-U05-J1",
+    "L2-U05-LK",
+    "L2-U05-T1",
+    "L2-U05-V1",
+    "L2-U05-W1"
+   ]
+  },
+  {
+   "id": "L2-U06",
+   "code": "U06",
+   "floor": "L2",
+   "name": "Unit 06",
+   "sourceName": "Plan unit 6",
+   "position": [
+    46.875,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 9,
+   "modelLabel": [
+    46.895,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U06-H1",
+    "L2-U06-J1",
+    "L2-U06-LK",
+    "L2-U06-T1",
+    "L2-U06-V1"
+   ]
+  },
+  {
+   "id": "L2-U07",
+   "code": "U07",
+   "floor": "L2",
+   "name": "Unit 07",
+   "sourceName": "Plan unit 7",
+   "position": [
+    43.125,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 9,
+   "modelLabel": [
+    43.145,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U07-H1",
+    "L2-U07-J1",
+    "L2-U07-LK",
+    "L2-U07-T1",
+    "L2-U07-V1",
+    "L2-U07-W1"
+   ]
+  },
+  {
+   "id": "L2-U08",
+   "code": "U08",
+   "floor": "L2",
+   "name": "Unit 08",
+   "sourceName": "Plan unit 8",
+   "position": [
+    39.375,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 9,
+   "modelLabel": [
+    39.395,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U08-H1",
+    "L2-U08-J1",
+    "L2-U08-LK",
+    "L2-U08-T1",
+    "L2-U08-V1"
+   ]
+  },
+  {
+   "id": "L2-U09",
+   "code": "U09",
+   "floor": "L2",
+   "name": "Unit 09",
+   "sourceName": "Plan unit 9",
+   "position": [
+    35.625,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 9,
+   "modelLabel": [
+    35.645,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U09-H1",
+    "L2-U09-J1",
+    "L2-U09-LK",
+    "L2-U09-T1",
+    "L2-U09-V1",
+    "L2-U09-W1"
+   ]
+  },
+  {
+   "id": "L2-U10",
+   "code": "U10",
+   "floor": "L2",
+   "name": "Unit 10",
+   "sourceName": "Plan unit 10",
+   "position": [
+    31.875,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 9,
+   "modelLabel": [
+    31.895,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U10-H1",
+    "L2-U10-J1",
+    "L2-U10-LK",
+    "L2-U10-T1",
+    "L2-U10-V1"
+   ]
+  },
+  {
+   "id": "L2-U11",
+   "code": "U11",
+   "floor": "L2",
+   "name": "Unit 11",
+   "sourceName": "Plan unit 11",
+   "position": [
+    28.125,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 9,
+   "modelLabel": [
+    28.145,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U11-H1",
+    "L2-U11-J1",
+    "L2-U11-LK",
+    "L2-U11-T1",
+    "L2-U11-V1",
+    "L2-U11-W1"
+   ]
+  },
+  {
+   "id": "L2-U12",
+   "code": "U12",
+   "floor": "L2",
+   "name": "Unit 12",
+   "sourceName": "Plan unit 12",
+   "position": [
+    24.375,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 9,
+   "modelLabel": [
+    24.395,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U12-H1",
+    "L2-U12-J1",
+    "L2-U12-LK",
+    "L2-U12-T1",
+    "L2-U12-V1"
+   ]
+  },
+  {
+   "id": "L2-U13",
+   "code": "U13",
+   "floor": "L2",
+   "name": "Unit 13",
+   "sourceName": "Plan unit 13",
+   "position": [
+    20.625,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 9,
+   "modelLabel": [
+    20.645,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U13-H1",
+    "L2-U13-J1",
+    "L2-U13-LK",
+    "L2-U13-T1",
+    "L2-U13-V1",
+    "L2-U13-W1"
+   ]
+  },
+  {
+   "id": "L2-U14",
+   "code": "U14",
+   "floor": "L2",
+   "name": "Unit 14",
+   "sourceName": "Plan unit 14",
+   "position": [
+    16.875,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 9,
+   "modelLabel": [
+    16.895,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U14-H1",
+    "L2-U14-J1",
+    "L2-U14-LK",
+    "L2-U14-T1",
+    "L2-U14-V1"
+   ]
+  },
+  {
+   "id": "L2-U15",
+   "code": "U15",
+   "floor": "L2",
+   "name": "Unit 15",
+   "sourceName": "Plan unit 15",
+   "position": [
+    13.125,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 9,
+   "modelLabel": [
+    13.145,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U15-H1",
+    "L2-U15-J1",
+    "L2-U15-LK",
+    "L2-U15-T1",
+    "L2-U15-V1",
+    "L2-U15-W1"
+   ]
+  },
+  {
+   "id": "L2-U16",
+   "code": "U16",
+   "floor": "L2",
+   "name": "Unit 16",
+   "sourceName": "Plan unit 16",
+   "position": [
+    9.375,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 9,
+   "modelLabel": [
+    9.395,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U16-H1",
+    "L2-U16-J1",
+    "L2-U16-LK",
+    "L2-U16-T1",
+    "L2-U16-V1"
+   ]
+  },
+  {
+   "id": "L2-U17",
+   "code": "U17",
+   "floor": "L2",
+   "name": "Unit 17",
+   "sourceName": "Plan unit 17",
+   "position": [
+    5.625,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 9,
+   "modelLabel": [
+    5.645,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U17-H1",
+    "L2-U17-J1",
+    "L2-U17-LK",
+    "L2-U17-T1",
+    "L2-U17-V1",
+    "L2-U17-W1"
+   ]
+  },
+  {
+   "id": "L2-U18",
+   "code": "U18",
+   "floor": "L2",
+   "name": "Unit 18",
+   "sourceName": "Plan unit 18",
+   "position": [
+    1.875,
+    7.31,
+    -4.075
+   ],
+   "width": 3.75,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 9,
+   "modelLabel": [
+    1.895,
+    10.505,
+    -0.72
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U18-H1",
+    "L2-U18-J1",
+    "L2-U18-LK",
+    "L2-U18-T1",
+    "L2-U18-V1"
+   ]
+  },
+  {
+   "id": "L2-U19",
+   "code": "U19",
+   "floor": "L2",
+   "name": "Unit 19",
+   "sourceName": "Plan unit 19",
+   "position": [
+    9.583,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 9,
+   "modelLabel": [
+    9.60333,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U19-H1",
+    "L2-U19-J1",
+    "L2-U19-LK",
+    "L2-U19-T1",
+    "L2-U19-V1",
+    "L2-U19-W1"
+   ]
+  },
+  {
+   "id": "L2-U20",
+   "code": "U20",
+   "floor": "L2",
+   "name": "Unit 20",
+   "sourceName": "Plan unit 20",
+   "position": [
+    13.75,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 9,
+   "modelLabel": [
+    13.77,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U20-H1",
+    "L2-U20-J1",
+    "L2-U20-LK",
+    "L2-U20-T1",
+    "L2-U20-V1"
+   ]
+  },
+  {
+   "id": "L2-U21",
+   "code": "U21",
+   "floor": "L2",
+   "name": "Unit 21",
+   "sourceName": "Plan unit 21",
+   "position": [
+    17.917,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 9,
+   "modelLabel": [
+    17.93667,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U21-H1",
+    "L2-U21-J1",
+    "L2-U21-LK",
+    "L2-U21-T1",
+    "L2-U21-V1",
+    "L2-U21-W1"
+   ]
+  },
+  {
+   "id": "L2-U22",
+   "code": "U22",
+   "floor": "L2",
+   "name": "Unit 22",
+   "sourceName": "Plan unit 22",
+   "position": [
+    22.083,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 9,
+   "modelLabel": [
+    22.10333,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U22-H1",
+    "L2-U22-J1",
+    "L2-U22-LK",
+    "L2-U22-T1",
+    "L2-U22-V1"
+   ]
+  },
+  {
+   "id": "L2-U23",
+   "code": "U23",
+   "floor": "L2",
+   "name": "Unit 23",
+   "sourceName": "Plan unit 23",
+   "position": [
+    26.25,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 58,
+   "guidePage": 9,
+   "modelLabel": [
+    26.27,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U23-H1",
+    "L2-U23-J1",
+    "L2-U23-LK",
+    "L2-U23-T1",
+    "L2-U23-V1",
+    "L2-U23-W1"
+   ]
+  },
+  {
+   "id": "L2-U24",
+   "code": "U24",
+   "floor": "L2",
+   "name": "Unit 24",
+   "sourceName": "Plan unit 24",
+   "position": [
+    30.417,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 59,
+   "guidePage": 9,
+   "modelLabel": [
+    30.43667,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U24-H1",
+    "L2-U24-J1",
+    "L2-U24-LK",
+    "L2-U24-T1",
+    "L2-U24-V1"
+   ]
+  },
+  {
+   "id": "L2-U25",
+   "code": "U25",
+   "floor": "L2",
+   "name": "Unit 25",
+   "sourceName": "Plan unit 25",
+   "position": [
+    34.583,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 55,
+   "guidePage": 9,
+   "modelLabel": [
+    34.60333,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U25-H1",
+    "L2-U25-J1",
+    "L2-U25-LK",
+    "L2-U25-T1",
+    "L2-U25-V1",
+    "L2-U25-W1"
+   ]
+  },
+  {
+   "id": "L2-U26",
+   "code": "U26",
+   "floor": "L2",
+   "name": "Unit 26",
+   "sourceName": "Plan unit 26",
+   "position": [
+    38.75,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 56,
+   "guidePage": 9,
+   "modelLabel": [
+    38.77,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U26-H1",
+    "L2-U26-J1",
+    "L2-U26-LK",
+    "L2-U26-T1",
+    "L2-U26-V1"
+   ]
+  },
+  {
+   "id": "L2-U27",
+   "code": "U27",
+   "floor": "L2",
+   "name": "Unit 27",
+   "sourceName": "Plan unit 27",
+   "position": [
+    42.917,
+    7.31,
+    -13.925
+   ],
+   "width": 4.167,
+   "depth": 8.15,
+   "priority": 57,
+   "guidePage": 9,
+   "modelLabel": [
+    42.93667,
+    10.505,
+    -17.28
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U27-H1",
+    "L2-U27-J1",
+    "L2-U27-LK",
+    "L2-U27-T1",
+    "L2-U27-V1",
+    "L2-U27-W1"
+   ]
+  },
+  {
+   "id": "L2-U28",
+   "code": "U28",
+   "floor": "L2",
+   "name": "Unit 28",
+   "sourceName": "Plan unit 28",
+   "position": [
+    47.8125,
+    7.31,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 58,
+   "guidePage": 9,
+   "modelLabel": [
+    47.8325,
+    10.505,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U28-H1",
+    "L2-U28-J1",
+    "L2-U28-LK",
+    "L2-U28-T1",
+    "L2-U28-V1",
+    "L2-U28-W1"
+   ]
+  },
+  {
+   "id": "L2-U29",
+   "code": "U29",
+   "floor": "L2",
+   "name": "Unit 29",
+   "sourceName": "Plan unit 29",
+   "position": [
+    53.4375,
+    7.31,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 59,
+   "guidePage": 9,
+   "modelLabel": [
+    53.4575,
+    10.505,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U29-H1",
+    "L2-U29-J1",
+    "L2-U29-LK",
+    "L2-U29-T1",
+    "L2-U29-V1",
+    "L2-U29-W1"
+   ]
+  },
+  {
+   "id": "L2-U30",
+   "code": "U30",
+   "floor": "L2",
+   "name": "Unit 30",
+   "sourceName": "Plan unit 30",
+   "position": [
+    59.0625,
+    7.31,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 55,
+   "guidePage": 9,
+   "modelLabel": [
+    59.0825,
+    10.505,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U30-H1",
+    "L2-U30-J1",
+    "L2-U30-LK",
+    "L2-U30-T1",
+    "L2-U30-V1",
+    "L2-U30-W1"
+   ]
+  },
+  {
+   "id": "L2-U31",
+   "code": "U31",
+   "floor": "L2",
+   "name": "Unit 31",
+   "sourceName": "Plan unit 31",
+   "position": [
+    64.6875,
+    7.31,
+    -24
+   ],
+   "width": 5.625,
+   "depth": 8,
+   "priority": 56,
+   "guidePage": 9,
+   "modelLabel": [
+    64.7075,
+    10.505,
+    -27.43
+   ],
+   "category": "Guest unit",
+   "proposed": true,
+   "assetIds": [
+    "L2-U31-H1",
+    "L2-U31-J1",
+    "L2-U31-LK",
+    "L2-U31-T1",
+    "L2-U31-V1",
+    "L2-U31-W1"
+   ]
+  },
+  {
+   "id": "L2-Z01",
+   "code": "Z01",
+   "floor": "L2",
+   "name": "West lift lobby",
+   "sourceName": "West lift lobby",
+   "position": [
+    3.75,
+    7.31,
+    -15.55
+   ],
+   "width": 7.5,
+   "depth": 4.9,
+   "priority": 98,
+   "guidePage": 9,
+   "modelLabel": [
+    3.4,
+    10.555,
+    -16.39
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z01-C1",
+    "L2-Z01-T1",
+    "L2-Z01-W1"
+   ]
+  },
+  {
+   "id": "L2-Z02",
+   "code": "Z02",
+   "floor": "L2",
+   "name": "West store",
+   "sourceName": "West store",
+   "position": [
+    1.5,
+    7.31,
+    -11.38
+   ],
+   "width": 3,
+   "depth": 3.08,
+   "priority": 30,
+   "guidePage": 9,
+   "modelLabel": [
+    2.83,
+    10.555,
+    -10.5
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z02-A1"
+   ]
+  },
+  {
+   "id": "L2-Z03",
+   "code": "Z03",
+   "floor": "L2",
+   "name": "Passage west",
+   "sourceName": "Passage west",
+   "position": [
+    10.5,
+    7.31,
+    -9
+   ],
+   "width": 19,
+   "depth": 1.7,
+   "priority": 30,
+   "guidePage": 9,
+   "modelLabel": [
+    11.29,
+    10.555,
+    -9.79
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z03-C1",
+    "L2-Z03-P1"
+   ]
+  },
+  {
+   "id": "L2-Z04",
+   "code": "Z04",
+   "floor": "L2",
+   "name": "Passage centre",
+   "sourceName": "Passage centre",
+   "position": [
+    27.7,
+    7.31,
+    -9
+   ],
+   "width": 15.4,
+   "depth": 1.7,
+   "priority": 30,
+   "guidePage": 9,
+   "modelLabel": [
+    28.37,
+    10.555,
+    -9.79
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z04-C1",
+    "L2-Z04-P1",
+    "L2-Z04-W1"
+   ]
+  },
+  {
+   "id": "L2-Z05",
+   "code": "Z05",
+   "floor": "L2",
+   "name": "Passage east",
+   "sourceName": "Passage east",
+   "position": [
+    40,
+    7.31,
+    -9
+   ],
+   "width": 9.2,
+   "depth": 1.7,
+   "priority": 30,
+   "guidePage": 9,
+   "modelLabel": [
+    41.52,
+    10.555,
+    -9.79
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z05-C1",
+    "L2-Z05-P1"
+   ]
+  },
+  {
+   "id": "L2-Z06",
+   "code": "Z06",
+   "floor": "L2",
+   "name": "East lift lobby",
+   "sourceName": "East lift lobby",
+   "position": [
+    48.75,
+    7.31,
+    -14.95
+   ],
+   "width": 7.5,
+   "depth": 6.1,
+   "priority": 97,
+   "guidePage": 9,
+   "modelLabel": [
+    49.73,
+    10.555,
+    -14.77
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z06-C1",
+    "L2-Z06-T1"
+   ]
+  },
+  {
+   "id": "L2-Z07",
+   "code": "Z07",
+   "floor": "L2",
+   "name": "Foyer",
+   "sourceName": "Foyer",
+   "position": [
+    57.4,
+    7.31,
+    -11.03
+   ],
+   "width": 9,
+   "depth": 3.5,
+   "priority": 96,
+   "guidePage": 9,
+   "modelLabel": [
+    57.56,
+    10.555,
+    -12.94
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z07-C1",
+    "L2-Z07-P1",
+    "L2-Z07-W1"
+   ]
+  },
+  {
+   "id": "L2-Z08",
+   "code": "Z08",
+   "floor": "L2",
+   "name": "North corridor",
+   "sourceName": "North corridor",
+   "position": [
+    56.22,
+    7.31,
+    -18.95
+   ],
+   "width": 14.8,
+   "depth": 1.8,
+   "priority": 95,
+   "guidePage": 9,
+   "modelLabel": [
+    56.0,
+    10.555,
+    -19.68
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-Z08-C1"
+   ]
+  },
+  {
+   "id": "L2-Z09",
+   "code": "Z09",
+   "floor": "L2",
+   "name": "Telecom room",
+   "sourceName": "Telecom provision",
+   "position": [
+    46.34,
+    7.31,
+    -10.88
+   ],
+   "width": 2.68,
+   "depth": 2.05,
+   "priority": 99,
+   "guidePage": 9,
+   "modelLabel": [
+    46.41,
+    10.555,
+    -10.5
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L2-A01",
+    "L2-A02",
+    "L2-A03",
+    "L2-A04",
+    "L2-ODF",
+    "L2-PDU-1",
+    "L2-PDU-2",
+    "L2-PP01",
+    "L2-PP02",
+    "L2-PP03",
+    "L2-PP04",
+    "L2-PP05",
+    "L2-PP06",
+    "L2-PP07",
+    "L2-PP08",
+    "L2-RACK",
+    "L2-UPS",
+    "L2-Z09-A1"
+   ]
+  },
+  {
+   "id": "L3-Z01",
+   "code": "Z01",
+   "floor": "L3",
+   "name": "Conference front",
+   "sourceName": "Conference front",
+   "position": [
+    9.2,
+    10.37,
+    -9
+   ],
+   "width": 7.7,
+   "depth": 15.8,
+   "priority": 99,
+   "guidePage": 10,
+   "modelLabel": [
+    10.62,
+    13.615,
+    -10.46
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z01-D1",
+    "L3-Z01-D2",
+    "L3-Z01-E1",
+    "L3-Z01-E2",
+    "L3-Z01-P1"
+   ]
+  },
+  {
+   "id": "L3-Z02",
+   "code": "Z02",
+   "floor": "L3",
+   "name": "Conference rear",
+   "sourceName": "Conference rear",
+   "position": [
+    33.17,
+    10.37,
+    -7.45
+   ],
+   "width": 7.9,
+   "depth": 12.3,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    33.43,
+    13.615,
+    -8.39
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z02-D1",
+    "L3-Z02-D2",
+    "L3-Z02-E1",
+    "L3-Z02-E2",
+    "L3-Z02-P1"
+   ]
+  },
+  {
+   "id": "L3-Z03",
+   "code": "Z03",
+   "floor": "L3",
+   "name": "Event desk",
+   "sourceName": "Event desk",
+   "position": [
+    35.5,
+    10.37,
+    -14.8
+   ],
+   "width": 3.3,
+   "depth": 3.4,
+   "priority": 91,
+   "guidePage": 10,
+   "modelLabel": [
+    35.57,
+    13.615,
+    -15.56
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z03-D1",
+    "L3-Z03-E1",
+    "L3-Z03-T1"
+   ]
+  },
+  {
+   "id": "L3-Z04",
+   "code": "Z04",
+   "floor": "L3",
+   "name": "West lobby",
+   "sourceName": "West lobby",
+   "position": [
+    3.75,
+    10.37,
+    -15.5
+   ],
+   "width": 7.5,
+   "depth": 5,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    3.12,
+    13.615,
+    -15.56
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z04-A1",
+    "L3-Z04-C1"
+   ]
+  },
+  {
+   "id": "L3-Z05",
+   "code": "Z05",
+   "floor": "L3",
+   "name": "Store",
+   "sourceName": "Store",
+   "position": [
+    2.6,
+    10.37,
+    -6.5
+   ],
+   "width": 5.2,
+   "depth": 13,
+   "priority": 92,
+   "guidePage": 10,
+   "modelLabel": [
+    2.14,
+    13.615,
+    -8.69
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z05-A1",
+    "L3-Z05-D1"
+   ]
+  },
+  {
+   "id": "L3-Z06",
+   "code": "Z06",
+   "floor": "L3",
+   "name": "Foyer pause area",
+   "sourceName": "Foyer pause area",
+   "position": [
+    41,
+    10.37,
+    -10.55
+   ],
+   "width": 7.1,
+   "depth": 4.95,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    40.7,
+    13.615,
+    -10.92
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z06-P1",
+    "L3-Z06-W1"
+   ]
+  },
+  {
+   "id": "L3-Z07",
+   "code": "Z07",
+   "floor": "L3",
+   "name": "East foyer",
+   "sourceName": "East foyer",
+   "position": [
+    56.1,
+    10.37,
+    -12
+   ],
+   "width": 7.1,
+   "depth": 7,
+   "priority": 93,
+   "guidePage": 10,
+   "modelLabel": [
+    56.38,
+    13.615,
+    -13.34
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z07-C1",
+    "L3-Z07-E1",
+    "L3-Z07-P1",
+    "L3-Z07-W1"
+   ]
+  },
+  {
+   "id": "L3-Z08",
+   "code": "Z08",
+   "floor": "L3",
+   "name": "Kitchen",
+   "sourceName": "Kitchen",
+   "position": [
+    41.25,
+    10.37,
+    -4
+   ],
+   "width": 7.5,
+   "depth": 8,
+   "priority": 94,
+   "guidePage": 10,
+   "modelLabel": [
+    41.38,
+    13.615,
+    -4.36
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z08-D1",
+    "L3-Z08-T1"
+   ]
+  },
+  {
+   "id": "L3-Z09",
+   "code": "Z09",
+   "floor": "L3",
+   "name": "Spa desk",
+   "sourceName": "Spa desk",
+   "position": [
+    48.75,
+    10.37,
+    -4
+   ],
+   "width": 7.5,
+   "depth": 8,
+   "priority": 96,
+   "guidePage": 10,
+   "modelLabel": [
+    48.24,
+    13.615,
+    -6.29
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z09-D1",
+    "L3-Z09-S1",
+    "L3-Z09-T1",
+    "L3-Z09-W1"
+   ]
+  },
+  {
+   "id": "L3-Z10",
+   "code": "Z10",
+   "floor": "L3",
+   "name": "Gym",
+   "sourceName": "Gym",
+   "position": [
+    61.65,
+    10.37,
+    -4
+   ],
+   "width": 11.65,
+   "depth": 8,
+   "priority": 97,
+   "guidePage": 10,
+   "modelLabel": [
+    63.43,
+    13.615,
+    -5.74
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z10-E1",
+    "L3-Z10-P1",
+    "L3-Z10-V1",
+    "L3-Z10-W1"
+   ]
+  },
+  {
+   "id": "L3-Z11",
+   "code": "Z11",
+   "floor": "L3",
+   "name": "Penthouse lobby",
+   "sourceName": "Penthouse lobby",
+   "position": [
+    49.4,
+    10.37,
+    -18.93
+   ],
+   "width": 8.7,
+   "depth": 1.8,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    49.99,
+    13.615,
+    -19.71
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z11-C1"
+   ]
+  },
+  {
+   "id": "L3-Z12",
+   "code": "Z12",
+   "floor": "L3",
+   "name": "Telecom room",
+   "sourceName": "Telecom provision",
+   "position": [
+    48.89,
+    10.37,
+    -9.52
+   ],
+   "width": 2.67,
+   "depth": 2.63,
+   "priority": 95,
+   "guidePage": 10,
+   "modelLabel": [
+    50.2,
+    13.615,
+    -11.04
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-A01",
+    "L3-A02",
+    "L3-ODF",
+    "L3-PDU-1",
+    "L3-PDU-2",
+    "L3-PP01",
+    "L3-PP02",
+    "L3-PP03",
+    "L3-RACK",
+    "L3-UPS",
+    "L3-Z12-A1",
+    "L3-Z12-B1"
+   ]
+  },
+  {
+   "id": "L3-Z13",
+   "code": "Z13",
+   "floor": "L3",
+   "name": "Penthouse",
+   "sourceName": "Penthouse",
+   "position": [
+    56.25,
+    10.37,
+    -23.95
+   ],
+   "width": 22.5,
+   "depth": 8.1,
+   "priority": 98,
+   "guidePage": 10,
+   "modelLabel": [
+    57.28,
+    13.615,
+    -26.64
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z13-A1",
+    "L3-Z13-H1",
+    "L3-Z13-J1",
+    "L3-Z13-LK",
+    "L3-Z13-T1",
+    "L3-Z13-V1",
+    "L3-Z13-W1"
+   ]
+  },
+  {
+   "id": "L3-Z14",
+   "code": "Z14",
+   "floor": "L3",
+   "name": "Conference seats 1",
+   "sourceName": "Conference seating",
+   "position": [
+    13.4,
+    10.37,
+    -13.5
+   ],
+   "width": 7.4,
+   "depth": 7.2,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    12.46,
+    13.615,
+    -15.06
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z14-W1"
+   ]
+  },
+  {
+   "id": "L3-Z15",
+   "code": "Z15",
+   "floor": "L3",
+   "name": "Conference seats 2",
+   "sourceName": "Conference seating",
+   "position": [
+    13.4,
+    10.37,
+    -4.6
+   ],
+   "width": 7.4,
+   "depth": 7.2,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    12.46,
+    13.615,
+    -4.78
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z15-W1"
+   ]
+  },
+  {
+   "id": "L3-Z16",
+   "code": "Z16",
+   "floor": "L3",
+   "name": "Conference seats 3",
+   "sourceName": "Conference seating",
+   "position": [
+    22,
+    10.37,
+    -13.5
+   ],
+   "width": 7.4,
+   "depth": 7.2,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    22.0,
+    13.615,
+    -15.06
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z16-W1"
+   ]
+  },
+  {
+   "id": "L3-Z17",
+   "code": "Z17",
+   "floor": "L3",
+   "name": "Conference seats 4",
+   "sourceName": "Conference seating",
+   "position": [
+    22,
+    10.37,
+    -4.6
+   ],
+   "width": 7.4,
+   "depth": 7.2,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    22.0,
+    13.615,
+    -4.78
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z17-W1"
+   ]
+  },
+  {
+   "id": "L3-Z18",
+   "code": "Z18",
+   "floor": "L3",
+   "name": "Conference seats 5",
+   "sourceName": "Conference seating",
+   "position": [
+    30.4,
+    10.37,
+    -13.5
+   ],
+   "width": 7.4,
+   "depth": 7.2,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    31.48,
+    13.615,
+    -15.06
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z18-W1"
+   ]
+  },
+  {
+   "id": "L3-Z19",
+   "code": "Z19",
+   "floor": "L3",
+   "name": "Conference seats 6",
+   "sourceName": "Conference seating",
+   "position": [
+    30.4,
+    10.37,
+    -4.6
+   ],
+   "width": 7.4,
+   "depth": 7.2,
+   "priority": 30,
+   "guidePage": 10,
+   "modelLabel": [
+    31.48,
+    13.615,
+    -4.78
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "L3-Z19-W1"
+   ]
+  },
+  {
+   "id": "R-Z01",
+   "code": "Z01",
+   "floor": "R",
+   "name": "Roof lobby",
+   "sourceName": "Roof lobby",
+   "position": [
+    48.75,
+    13.43,
+    -14.95
+   ],
+   "width": 7.5,
+   "depth": 6.1,
+   "priority": 99,
+   "guidePage": 11,
+   "modelLabel": [
+    51.73,
+    19.815,
+    -16.81
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "R-Z01-A1",
+    "R-Z01-C1"
+   ]
+  },
+  {
+   "id": "R-Z02",
+   "code": "Z02",
+   "floor": "R",
+   "name": "Plant interface",
+   "sourceName": "Plant interface provision",
+   "position": [
+    53.4,
+    13.43,
+    -15.92
+   ],
+   "width": 2.45,
+   "depth": 2.7,
+   "priority": 98,
+   "guidePage": 11,
+   "modelLabel": [
+    53.75,
+    19.815,
+    -16.64
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "R-Z02-B1"
+   ]
+  },
+  {
+   "id": "GT-Z01",
+   "code": "Z01",
+   "floor": "GT",
+   "name": "Guard desk",
+   "sourceName": "Guard desk",
+   "position": [
+    47.35,
+    0,
+    11
+   ],
+   "width": 2.7,
+   "depth": 6,
+   "priority": 99,
+   "guidePage": 12,
+   "modelLabel": [
+    47.32,
+    3.245,
+    11.74
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "GT-A01",
+    "GT-ODF",
+    "GT-PDU-1",
+    "GT-PDU-2",
+    "GT-PP01",
+    "GT-RACK",
+    "GT-UPS",
+    "GT-Z01-D1",
+    "GT-Z01-N1",
+    "GT-Z01-T1"
+   ]
+  },
+  {
+   "id": "GT-Z02",
+   "code": "Z02",
+   "floor": "GT",
+   "name": "Inbound lane",
+   "sourceName": "Inbound lane",
+   "position": [
+    57,
+    0,
+    11
+   ],
+   "width": 4.85,
+   "depth": 5.9,
+   "priority": 98,
+   "guidePage": 12,
+   "modelLabel": [
+    59.64,
+    3.245,
+    9.35
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "GT-Z02-A1",
+    "GT-Z02-C1"
+   ]
+  },
+  {
+   "id": "GT-Z03",
+   "code": "Z03",
+   "floor": "GT",
+   "name": "Outbound lane",
+   "sourceName": "Outbound lane",
+   "position": [
+    51.83,
+    0,
+    11
+   ],
+   "width": 4.9,
+   "depth": 5.9,
+   "priority": 97,
+   "guidePage": 12,
+   "modelLabel": [
+    49.32,
+    3.245,
+    9.38
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "GT-Z03-A1",
+    "GT-Z03-C1"
+   ]
+  },
+  {
+   "id": "GT-Z04",
+   "code": "Z04",
+   "floor": "GT",
+   "name": "Pedestrian entry",
+   "sourceName": "Pedestrian entry",
+   "position": [
+    47.35,
+    0,
+    14.58
+   ],
+   "width": 2.3,
+   "depth": 1,
+   "priority": 96,
+   "guidePage": 12,
+   "modelLabel": [
+    47.34,
+    3.245,
+    14.88
+   ],
+   "category": "Room or zone",
+   "proposed": true,
+   "assetIds": [
+    "GT-Z04-C1",
+    "GT-Z04-T1"
+   ]
+  }
+ ]
+}

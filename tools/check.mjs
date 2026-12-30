@@ -1,0 +1,26 @@
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+const read=f=>JSON.parse(fs.readFileSync('public/'+f+'.json','utf8'))
+const bin=fs.readFileSync('public/hotel.glb')
+assert.equal(bin.toString('ascii',0,4),'glTF')
+assert.equal(bin.readUInt32LE(4),2)
+assert.equal(bin.readUInt32LE(8),bin.length)
+const len=bin.readUInt32LE(12),doc=JSON.parse(bin.toString('utf8',20,20+len))
+assert.equal(doc.buffers[0].byteLength,bin.length-len-28)
+for(const v of doc.bufferViews)assert(v.byteOffset+v.byteLength<=doc.buffers[0].byteLength)
+const {rooms,floors}=read('rooms'),assets=read('equipment')
+assert.equal(new Set(rooms.map(r=>r.id)).size,131)
+assert.equal(floors.length,7)
+assert.equal(new Set(assets.map(a=>a.id)).size,607)
+assert.equal(assets.filter(a=>a.port).length,456)
+for(const a of assets){
+ const n=doc.nodes[a.node],r=rooms.find(r=>r.id===a.roomId)
+ assert.equal(n.extras.assetId,a.id)
+ assert.equal(n.extras.level,a.floor)
+ assert(r.assetIds.includes(a.id)&&r.floor===a.floor)
+ assert(Math.hypot(...a.origin.map((v,i)=>v-n.matrix[12+i]))<.001)
+ assert(floors.some(f=>f.id===a.floor&&f.roomIds.includes(r.id)))
+}
+assert.equal(doc.nodes.filter(o=>o.extras.endpoint).length,456)
+assert(fs.existsSync('public/guide.pdf'))
+console.log(doc.nodes.length,'nodes /',rooms.length,'rooms and zones /',assets.length,'assets verified')
